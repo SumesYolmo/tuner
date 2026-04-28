@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accurate Guitar Tuner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="tuner-container">
+    <h1>🎸 Guitar Tuner</h1>
+    <div class="string-display">
+        <span id="note">--</span>
+    </div>
+    <div class="needle-container">
+        <div class="needle" id="needle"></div>
+        <div class="center-line"></div>
+    </div>
+    <div class="frequency-display">
+        <span id="frequency">0 Hz</span>
+    </div>
+    <button id="start-btn">Start Tuning</button>
+</div>
+
+<script src="https://unpkg.com/ml5@0.12.2/dist/ml5.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
